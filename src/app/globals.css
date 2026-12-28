@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-montserrat), "Montserrat", system-ui, -apple-system, sans-serif;
+  --font-serif-display: var(--font-cinzel), "Cinzel", Georgia, serif;
+  --font-name: var(--font-playfair), "Playfair Display", Georgia, serif;
+
+  --color-navy-950: #041b3a;
+  --color-navy-900: #062957;
+  --color-navy-800: #0b3466;
+  --color-navy-700: #134684;
+  --color-royal-600: #1b65c0;
+  --color-royal-500: #1e78e0;
+  --color-sky-300: #6bb0f5;
+  --color-gold-500: #c9a23a;
+  --color-gold-400: #e2c263;
+  --color-gold-700: #8e6f1e;
+}
+
+html,
+body {
+  background-color: #f6f8fb;
+  color: #0f172a;
+  font-family: var(--font-montserrat), "Montserrat", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: var(--font-cinzel), "Cinzel", Georgia, serif;
+}
+
+.font-name {
+  font-family: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+/* Smooth subtle scrollbar for admin tables */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
